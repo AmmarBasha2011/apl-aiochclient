@@ -1,0 +1,20 @@
+{
+  "name": "aiochclient",
+  "package": "aiochclient",
+  "version": "1.0.0",
+  "title": "مكتبة aiochclient — مكتبة aiochclient للغة APL للغة APL",
+  "description": "مكتبة aiochclient للغة APL. كلمات عربية للغة APL تلف حزمة aiochclient.",
+  "entry": "aiochclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiochclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiochclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiochclient"
+}
